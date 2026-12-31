@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rhino"
+description = "A journal-article repository exposed as a JSON API"
+readme = "README.md"
+requires-python = ">=3.12"
+license = "MIT"
+license-files = ["LICENSE.txt"]
+dynamic = ["version"]
+dependencies = [
+    "boto3>=1.36",
+    "flask>=3.1",
+    "pyyaml>=6",
+    "saxonche>=13.1",
+    "sqlalchemy>=2.0.40",
+]
+
+[project.optional-dependencies]
+server = ["gunicorn>=23"]
+test = ["moto[s3,server]>=5", "pytest>=8"]
+
+[tool.setuptools]
+packages = ["rhino", "rhino.api", "rhino.services", "rhino.xml"]
+
+[tool.setuptools.dynamic]
+version = { attr = "rhino.__version__" }
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

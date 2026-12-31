@@ -39,3 +39,15 @@ test-output/
 **/.pytest_cache/
 
 **/pytest_report/
+# Python #
+__pycache__/
+.venv/
+*.egg-info/
+build/
+dist/
+
+# Local configuration and data #
+/rhino.yaml
+/*.db
+/*.db-shm
+/*.db-wal
