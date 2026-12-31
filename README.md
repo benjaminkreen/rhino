@@ -67,8 +67,9 @@ curl -X POST 'http://localhost:8000/articles/10.1371++journal.pone.0170224/revis
 curl http://localhost:8000/articles/10.1371++journal.pone.0170224/ingestions/1
 ```
 
-A package is a zip archive with a `manifest.xml` that describes its other files.
-There is an example in `tests/fixtures/packages`.
+A package is a zip archive with a `manifest.xml` that describes its other files,
+in the format that `docs/manifest.dtd` defines. There is an example in
+`tests/fixtures/packages`.
 
 ## Code
 
