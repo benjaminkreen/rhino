@@ -1,0 +1,41 @@
+# Copy to rhino.yaml, or point the RHINO_CONFIG environment variable at another path.
+#
+# Never put credentials here. The S3 client reads them from the usual AWS sources, such as the
+# AWS_ACCESS_KEY_ID and AWS_SECRET_ACCESS_KEY environment variables.
+
+prettyPrintJson: true
+
+# Any SQLite URL that SQLAlchemy accepts. RHINO_DATABASE_URL overrides it.
+databaseUrl: sqlite:///rhino.db
+
+# S3-compatible storage. Leave out an address to use AWS S3 itself.
+contentRepo:
+  region: us-east-1
+  pathStyle: true # most S3-compatible servers need this
+  corpus: # article files
+    address: http://localhost:9000
+    bucket: corpus
+    secondaryBuckets:
+      # Articles sent to a secondary bucket are matched to a journal by name, not by eISSN.
+      - preprints
+  editorial: # served at /repo/<key>/<version>
+    address: http://localhost:9000
+    bucket: editorial
+
+# The <meta-name> of the manuscript <custom-meta> elements that hold each value.
+manuscriptCustomMeta:
+  revisionDate: Publication Update
+  publicationStage: PLOS Publication Stage
+
+# Comments made after this date record whether the author declared a competing interest.
+competingInterestPolicyStart: 2009-03-20
+
+# Largest accepted request body. Unlimited if left out.
+# maxUploadBytes: 1073741824
+
+# Subject classification. Only needed by the /articles/<doi>/categories services.
+# taxonomy:
+#   server: http://localhost:9138/
+#   thesaurus: plosthes
+#   categoryBlacklist:
+#     - /Earth sciences/Geography/Regional geography

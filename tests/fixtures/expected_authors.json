@@ -1,0 +1,493 @@
+{
+  "pone.0005723.xml": [
+    {
+      "givenNames": "Jens L.",
+      "surnames": "Franzen",
+      "affiliations": [
+        "Forschungsinstitut Senckenberg, Frankfurt, Germany",
+        "Naturhistorisches Museum Basel, Basel, Switzerland"
+      ]
+    },
+    {
+      "givenNames": "Philip D.",
+      "surnames": "Gingerich",
+      "affiliations": [
+        "Museum of Paleontology and Department of Geological Sciences, University of Michigan, Ann Arbor, Michigan, United States of America"
+      ]
+    },
+    {
+      "givenNames": "Jörg",
+      "surnames": "Habersetzer",
+      "affiliations": [
+        "Forschungsinstitut Senckenberg, Frankfurt, Germany"
+      ]
+    },
+    {
+      "givenNames": "Jørn H.",
+      "surnames": "Hurum",
+      "corresponding": "<span class=\"email\">* E-mail:</span> <a href=\"mailto:j.h.hurum@nhm.uio.no\">j.h.hurum@nhm.uio.no</a>",
+      "affiliations": [
+        "Natural History Museum, University of Oslo, Oslo, Norway"
+      ]
+    },
+    {
+      "givenNames": "Wighart",
+      "surnames": "von Koenigswald",
+      "affiliations": [
+        "Steinmann-Institut für Geologie, Mineralogie und Paläontologie, Universität Bonn, Bonn, Germany"
+      ]
+    },
+    {
+      "givenNames": "B. Holly",
+      "surnames": "Smith",
+      "affiliations": [
+        "Museum of Anthropology, University of Michigan, Ann Arbor, Michigan, United States of America"
+      ]
+    }
+  ],
+  "journal.pone.0032315.xml": [
+    {
+      "givenNames": "Peder",
+      "surnames": "Fode",
+      "affiliations": [
+        "Department for Microbiological Surveillance and Research, Statens Serum Institut, Copenhagen, Denmark"
+      ]
+    },
+    {
+      "givenNames": "Anders Rhod",
+      "surnames": "Larsen",
+      "affiliations": [
+        "Department for Microbiological Surveillance and Research, Statens Serum Institut, Copenhagen, Denmark"
+      ]
+    },
+    {
+      "givenNames": "Bjarke",
+      "surnames": "Feenstra",
+      "affiliations": [
+        "Department of Epidemiological Research, Statens Serum Institut, Copenhagen, Denmark"
+      ]
+    },
+    {
+      "givenNames": "Cathrine",
+      "surnames": "Jespersgaard",
+      "affiliations": [
+        "Department of Clinical Biochemistry and Immunology, Statens Serum Institut, Copenhagen, Denmark"
+      ]
+    },
+    {
+      "givenNames": "Robert Leo",
+      "surnames": "Skov",
+      "affiliations": [
+        "Department for Microbiological Surveillance and Research, Statens Serum Institut, Copenhagen, Denmark"
+      ]
+    },
+    {
+      "givenNames": "Marc",
+      "surnames": "Stegger",
+      "affiliations": [
+        "Department for Microbiological Surveillance and Research, Statens Serum Institut, Copenhagen, Denmark"
+      ]
+    },
+    {
+      "givenNames": "Vance G.",
+      "surnames": "Fowler",
+      "suffix": "Jr",
+      "affiliations": [
+        "Department of Infectious Diseases, Duke Medical Center, Durham, North Carolina, United States of America"
+      ]
+    },
+    {
+      "givenNames": "the Danish SAB Study Group Consortium",
+      "customFootnotes": [
+        "<p><span class=\"rel-footnote\">¶</span>Membership of the Danish SAB Study Group Consortium is provided in the Acknowledgments.</p>"
+      ]
+    },
+    {
+      "givenNames": "Paal Skytt",
+      "surnames": "Andersen",
+      "corresponding": "<span class=\"email\">* E-mail:</span> <a href=\"mailto:psa@ssi.dk\">psa@ssi.dk</a>",
+      "affiliations": [
+        "Department for Microbiological Surveillance and Research, Statens Serum Institut, Copenhagen, Denmark"
+      ]
+    }
+  ],
+  "journal.pone.0091831.xml": [
+    {
+      "givenNames": "Gulrez Shah",
+      "surnames": "Azhar",
+      "corresponding": "<span class=\"email\">* E-mail:</span> <a href=\"mailto:gsazhar@iiphg.org\">gsazhar@iiphg.org</a>",
+      "affiliations": [
+        "Indian Institute of Public Health, Ahmedabad, Gujarat, India",
+        "Public Health Foundation of India, New Delhi, India"
+      ]
+    },
+    {
+      "givenNames": "Dileep",
+      "surnames": "Mavalankar",
+      "affiliations": [
+        "Indian Institute of Public Health, Ahmedabad, Gujarat, India",
+        "Public Health Foundation of India, New Delhi, India"
+      ]
+    },
+    {
+      "givenNames": "Amruta",
+      "surnames": "Nori-Sarma",
+      "affiliations": [
+        "Indian Institute of Public Health, Ahmedabad, Gujarat, India",
+        "Columbia Mailman School of Public Health, New York, New York, United States of America"
+      ]
+    },
+    {
+      "givenNames": "Ajit",
+      "surnames": "Rajiva",
+      "affiliations": [
+        "Indian Institute of Public Health, Ahmedabad, Gujarat, India"
+      ]
+    },
+    {
+      "givenNames": "Priya",
+      "surnames": "Dutta",
+      "affiliations": [
+        "Indian Institute of Public Health, Ahmedabad, Gujarat, India"
+      ]
+    },
+    {
+      "givenNames": "Anjali",
+      "surnames": "Jaiswal",
+      "affiliations": [
+        "Natural Resources Defense Council, New York, New York, United States of America"
+      ]
+    },
+    {
+      "givenNames": "Perry",
+      "surnames": "Sheffield",
+      "affiliations": [
+        "Icahn School of Medicine at Mount Sinai, New York, New York, United States of America"
+      ]
+    },
+    {
+      "givenNames": "Kim",
+      "surnames": "Knowlton",
+      "affiliations": [
+        "Columbia Mailman School of Public Health, New York, New York, United States of America",
+        "Natural Resources Defense Council, New York, New York, United States of America"
+      ]
+    },
+    {
+      "givenNames": "Jeremy J.",
+      "surnames": "Hess",
+      "onBehalfOf": "on behalf of the Ahmedabad HeatClimate Study Group",
+      "affiliations": [
+        "Department of Emergency Medicine, Emory University School of Medicine, Atlanta, Georgia, United States of America",
+        "Department of Environmental Health, Emory University School of Public Health, Atlanta, Georgia, United States of America"
+      ],
+      "customFootnotes": [
+        "<p>Membership of the Ahmedabad Heat and Climate Study Group is provided in the Acknowledgments</p>"
+      ]
+    }
+  ],
+  "journal.pone.0094497.xml": [
+    {
+      "givenNames": "Clementina E.",
+      "surnames": "Cocuzza",
+      "equalContrib": true,
+      "affiliations": [
+        "Dipartimento di Chirurgia e Medicina Traslazionale, Università di Milano-Bicocca, Monza, Italy"
+      ]
+    },
+    {
+      "givenNames": "Fabrizio",
+      "surnames": "Piazza",
+      "equalContrib": true,
+      "affiliations": [
+        "Dipartimento di Chirurgia e Medicina Traslazionale, Università di Milano-Bicocca, Monza, Italy"
+      ]
+    },
+    {
+      "givenNames": "Rosario",
+      "surnames": "Musumeci",
+      "corresponding": "<span class=\"email\">* E-mail:</span> <a href=\"mailto:guido.cavaletti@unimibit\">guido.cavaletti@unimibit</a> (RM); <a href=\"mailto:guido.cavaletti@unimibit\">guido.cavaletti@unimibit</a> (GC)",
+      "affiliations": [
+        "Dipartimento di Chirurgia e Medicina Traslazionale, Università di Milano-Bicocca, Monza, Italy"
+      ]
+    },
+    {
+      "givenNames": "Davide",
+      "surnames": "Oggioni",
+      "affiliations": [
+        "Dipartimento di Chirurgia e Medicina Traslazionale, Università di Milano-Bicocca, Monza, Italy"
+      ]
+    },
+    {
+      "givenNames": "Simona",
+      "surnames": "Andreoni",
+      "affiliations": [
+        "Dipartimento di Chirurgia e Medicina Traslazionale, Università di Milano-Bicocca, Monza, Italy"
+      ]
+    },
+    {
+      "givenNames": "Margherita",
+      "surnames": "Gardinetti",
+      "affiliations": [
+        "Dipartimento di Chirurgia e Medicina Traslazionale, Università di Milano-Bicocca, Monza, Italy"
+      ]
+    },
+    {
+      "givenNames": "Letizia",
+      "surnames": "Fusco",
+      "affiliations": [
+        "Dipartimento di Chirurgia e Medicina Traslazionale, Università di Milano-Bicocca, Monza, Italy"
+      ]
+    },
+    {
+      "givenNames": "Maura",
+      "surnames": "Frigo",
+      "affiliations": [
+        "Clinica Neurologica, A.O. S. Gerardo, Monza, Italy"
+      ]
+    },
+    {
+      "givenNames": "Paola",
+      "surnames": "Banfi",
+      "affiliations": [
+        "Dipartimento di Neurologia, Ospedale di Circolo e Fondazione Macchi, Varese, Italy"
+      ]
+    },
+    {
+      "givenNames": "Maria R.",
+      "surnames": "Rottoli",
+      "affiliations": [
+        "Centro Sclerosi Multipla, A.O. Ospedale Papa Giovanni XXIII, Bergamo, Italy"
+      ]
+    },
+    {
+      "givenNames": "Paolo",
+      "surnames": "Confalonieri",
+      "affiliations": [
+        "U.O. Neurologia IV, Centro Sclerosi Multipla, Fondazione Istituto Neurologico “Carlo Besta”, Milano, Italy"
+      ]
+    },
+    {
+      "givenNames": "Monica",
+      "surnames": "Rezzonico",
+      "affiliations": [
+        "Dipartimento di Neurologia, A.O Sant'Anna, Como, Italy"
+      ]
+    },
+    {
+      "givenNames": "Maria T.",
+      "surnames": "Ferrò",
+      "affiliations": [
+        "Centro Sclerosi Multipla, Dipartimento di Neurologia, A.O. Ospedale Maggiore, Crema, Italy"
+      ]
+    },
+    {
+      "givenNames": "Guido",
+      "surnames": "Cavaletti",
+      "onBehalfOf": "on behalf of the EBV-MS Italian Study Group",
+      "corresponding": "<span class=\"email\">* E-mail:</span> <a href=\"mailto:guido.cavaletti@unimibit\">guido.cavaletti@unimibit</a> (RM); <a href=\"mailto:guido.cavaletti@unimibit\">guido.cavaletti@unimibit</a> (GC)",
+      "affiliations": [
+        "Dipartimento di Chirurgia e Medicina Traslazionale, Università di Milano-Bicocca, Monza, Italy"
+      ],
+      "customFootnotes": [
+        "<p>Membership of the EBV-MS Italian Study Group is provided in the Acknowledgments.</p>"
+      ]
+    }
+  ],
+  "journal.pone.0099781.xml": [
+    {
+      "givenNames": "Lucile",
+      "surnames": "Mercadel",
+      "corresponding": "<span class=\"email\">* E-mail:</span> <a href=\"mailto:lucile.mercadal@psl.aphp.fr\">lucile.mercadal@psl.aphp.fr</a>",
+      "affiliations": [
+        "Inserm, Centre for research in Epidemiology and Population Health, U1018, Epidemiology of Diabetes, Obesity, and Kidney Diseases Team, Villejuif, France",
+        "Department of Nephrology, Hôpital Pitié-Salpêtrière, Assistance Publique-Hôpitaux de Paris, Paris, France"
+      ]
+    },
+    {
+      "givenNames": "Marie",
+      "surnames": "Metzger",
+      "affiliations": [
+        "Inserm, Centre for research in Epidemiology and Population Health, U1018, Epidemiology of Diabetes, Obesity, and Kidney Diseases Team, Villejuif, France",
+        "Université Paris Sud 11, U1018, Villejuif, France"
+      ]
+    },
+    {
+      "givenNames": "Jean Philippe",
+      "surnames": "Haymann",
+      "affiliations": [
+        "Department of Physiology and Nephrology, Hôpital Tenon, Assistance Publique-Hôpitaux de Paris, Université Pierre et Marie Curie, Inserm U702, Paris, France"
+      ]
+    },
+    {
+      "givenNames": "Eric",
+      "surnames": "Thervet",
+      "affiliations": [
+        "Department of Nephrology, Hôpital Européen G Pompidou, Assistance Publique-hôpitaux de Paris, Paris, France"
+      ]
+    },
+    {
+      "givenNames": "Jean-Jacques",
+      "surnames": "Boffa",
+      "affiliations": [
+        "Department of Nephrology, Hôpital Tenon, Assistance Publique-hôpitaux de Paris, université Pierre et Marie Curie, Paris, France"
+      ]
+    },
+    {
+      "givenNames": "Martin",
+      "surnames": "Flamant",
+      "affiliations": [
+        "Department of Physiology, Hôpital Bichat, Assistance Publique-hôpitaux de Paris, Paris, France",
+        "Inserm U699, Paris, France"
+      ]
+    },
+    {
+      "givenNames": "François",
+      "surnames": "Vrtovsnik",
+      "affiliations": [
+        "Inserm U699, Paris, France",
+        "Department of Nephrology, Hôpital Bichat, Assistance Publique-hôpitaux de Paris, Université Pierre et Marie Curie, Paris, France"
+      ]
+    },
+    {
+      "givenNames": "Pascal",
+      "surnames": "Houillier",
+      "affiliations": [
+        "Department of Physiology, Hôpital Européen G Pompidou, Assistance Publique-hôpitaux de Paris, Université Paris Descartes, Paris, France"
+      ]
+    },
+    {
+      "givenNames": "Marc",
+      "surnames": "Froissart",
+      "affiliations": [
+        "Inserm, Centre for research in Epidemiology and Population Health, U1018, Epidemiology of Diabetes, Obesity, and Kidney Diseases Team, Villejuif, France"
+      ]
+    },
+    {
+      "givenNames": "Bénédicte",
+      "surnames": "Stengel",
+      "onBehalfOf": "on behalf of the NephroTest Study Group",
+      "affiliations": [
+        "Inserm, Centre for research in Epidemiology and Population Health, U1018, Epidemiology of Diabetes, Obesity, and Kidney Diseases Team, Villejuif, France",
+        "Université Paris Sud 11, U1018, Villejuif, France"
+      ],
+      "customFootnotes": [
+        "<p>Membership of the NephroTest Study Group is provided in the Acknowledgments..</p>"
+      ]
+    }
+  ],
+  "journal.pone.0055490.xml": [
+    {
+      "givenNames": "Michael P.",
+      "surnames": "Heaton",
+      "equalContrib": true,
+      "corresponding": "<span class=\"email\">* E-mail:</span> <a href=\"mailto:mike.heaton@ars.usda.gov\">mike.heaton@ars.usda.gov</a> (MPH); <a href=\"mailto:ted.kalbfleisch@louisville.edu\">ted.kalbfleisch@louisville.edu</a> (TSK)",
+      "affiliations": [
+        "U.S. Meat Animal Research Center (USMARC), Clay Center, Nebraska, United States of America"
+      ]
+    },
+    {
+      "givenNames": "Theodore S.",
+      "surnames": "Kalbfleisch",
+      "equalContrib": true,
+      "corresponding": "<span class=\"email\">* E-mail:</span> <a href=\"mailto:mike.heaton@ars.usda.gov\">mike.heaton@ars.usda.gov</a> (MPH); <a href=\"mailto:ted.kalbfleisch@louisville.edu\">ted.kalbfleisch@louisville.edu</a> (TSK)",
+      "affiliations": [
+        "Department of Biochemistry and Molecular Biology, School of Medicine, University of Louisville, Louisville, Kentucky, United States of America",
+        "Intrepid Bioinformatics, Louisville, Kentucky, United States of America"
+      ]
+    },
+    {
+      "givenNames": "Dustin T.",
+      "surnames": "Petrik",
+      "affiliations": [
+        "GeneSeek, a Neogen company, Lincoln, Nebraska, United States of America"
+      ]
+    },
+    {
+      "givenNames": "Barry",
+      "surnames": "Simpson",
+      "affiliations": [
+        "GeneSeek, a Neogen company, Lincoln, Nebraska, United States of America"
+      ]
+    },
+    {
+      "givenNames": "James W.",
+      "surnames": "Kijas",
+      "affiliations": [
+        "Division of Animal, Food and Health Sciences, CSIRO, Brisbane, Australia"
+      ]
+    },
+    {
+      "givenNames": "Michael L.",
+      "surnames": "Clawson",
+      "affiliations": [
+        "U.S. Meat Animal Research Center (USMARC), Clay Center, Nebraska, United States of America"
+      ]
+    },
+    {
+      "givenNames": "Carol G.",
+      "surnames": "Chitko-McKown",
+      "affiliations": [
+        "U.S. Meat Animal Research Center (USMARC), Clay Center, Nebraska, United States of America"
+      ]
+    },
+    {
+      "givenNames": "Gregory P.",
+      "surnames": "Harhay",
+      "affiliations": [
+        "U.S. Meat Animal Research Center (USMARC), Clay Center, Nebraska, United States of America"
+      ]
+    },
+    {
+      "givenNames": "Kreg A.",
+      "surnames": "Leymaster",
+      "affiliations": [
+        "U.S. Meat Animal Research Center (USMARC), Clay Center, Nebraska, United States of America"
+      ]
+    },
+    {
+      "givenNames": "the International Sheep Genomics Consortium",
+      "customFootnotes": [
+        "<p><span class=\"rel-footnote\">¶</span>Membership of the International Sheep Genomics Consortium is provided in the Acknowledgments and at <ext-link xmlns:xlink=\"http://www.w3.org/1999/xlink\" ext-link-type=\"uri\" xlink:href=\"http://www.sheephapmap.org/participants.php\" xlink:type=\"simple\">http://www.sheephapmap.org/participants.php</ext-link>.</p>"
+      ]
+    }
+  ],
+  "journal.pgen.0030208.xml": [
+    {
+      "givenNames": "Patrick J",
+      "surnames": "Collins",
+      "affiliations": [
+        "Department of Genetics, Stanford University School of Medicine, Stanford, California, United States of America"
+      ]
+    },
+    {
+      "givenNames": "Yuya",
+      "surnames": "Kobayashi",
+      "affiliations": [
+        "Department of Genetics, Stanford University School of Medicine, Stanford, California, United States of America"
+      ]
+    },
+    {
+      "givenNames": "Loan",
+      "surnames": "Nguyen",
+      "affiliations": [
+        "Department of Genetics, Stanford University School of Medicine, Stanford, California, United States of America"
+      ]
+    },
+    {
+      "givenNames": "Nathan D",
+      "surnames": "Trinklein",
+      "affiliations": [
+        "Department of Genetics, Stanford University School of Medicine, Stanford, California, United States of America"
+      ]
+    },
+    {
+      "givenNames": "Richard M",
+      "surnames": "Myers",
+      "affiliations": [
+        "Department of Genetics, Stanford University School of Medicine, Stanford, California, United States of America"
+      ],
+      "corresponding": "<span class=\"email\">*</span>To whom correspondence should be addressed. E-mail: <a href=\"mailto:myers@shgc.stanford.edu\">myers@shgc.stanford.edu</a> "
+    }
+  ]
+}

@@ -1,41 +1,19 @@
-# Compiled code #
-*.class
-*.pyc
-
-# Package Files #
-*.jar
-*.war
-*.ear
-
-# Build locations #
-overlays/
-target/
-
-# Project metadata #
+# Editors and operating systems #
 .idea/
-.classpath
-.factorypath
-.project
-.pydevproject
-.apt_generated/
-.settings/
-test-output/
 *.iml
-*.ipr
-*.iws
-
-# Temporary files #
 *~
-
-# Backup files #
-
-
-# Backup files #
-*.versionsBackup
-
 .DS_Store
-**/.DS_Store
-.pytest_cache/
-**/.pytest_cache/
 
-**/pytest_report/
+# Python #
+__pycache__/
+.pytest_cache/
+.venv/
+*.egg-info/
+build/
+dist/
+
+# Local configuration and data #
+/rhino.yaml
+/*.db
+/*.db-shm
+/*.db-wal
